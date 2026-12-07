@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codex2agy"
+version = "0.1.0"
+description = "Cross-platform (macOS & Windows) full-workspace migrator from OpenAI Codex Desktop to Google Antigravity Desktop: projects, conversations, scheduled automations, MCP servers, skills, and rules."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+keywords = ["codex", "antigravity", "migration", "ai-agent", "mcp", "macos", "windows"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.scripts]
+codex2agy = "codex2agy.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/codex2agy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
