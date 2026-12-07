@@ -1,5 +1,8 @@
 # codex2agy（中文说明）
 
+[![LINUX DO](https://img.shields.io/badge/LINUX_DO-社区认可-1f883d?style=flat-square)](https://linux.do/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)
+
 [English README](./README.md)
 
 **跨平台（`macOS` / `Windows` / `Linux`）的 OpenAI Codex Desktop → Google Antigravity Desktop 全量工作区迁移工具。**
@@ -51,3 +54,5 @@ codex2agy migrate-config \
 ## 开源协议与致谢
 
 MIT License。`agy_sessions.py` 中的净室 Protobuf 编解码实现改编自 [`xhluca/session-migrate`](https://github.com/xhluca/session-migrate)（MIT 协议），并针对 macOS 与 Windows 版 Antigravity Desktop 做了桌面端协议与多项目适配。
+
+社区交流与友链：[LINUX DO](https://linux.do/) — 真诚、友善、团结、专业，共建你我引以为荣之社区。

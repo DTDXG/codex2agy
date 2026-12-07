@@ -1,5 +1,8 @@
 # codex2agy
 
+[![LINUX DO](https://img.shields.io/badge/LINUX_DO-Community-1f883d?style=flat-square)](https://linux.do/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)
+
 [中文文档](./README.zh-CN.md)
 
 **Full-workspace cross-platform migrator (`macOS`, `Windows`, and `Linux`) from OpenAI Codex Desktop to Google Antigravity Desktop.**
@@ -92,3 +95,5 @@ codex2agy migrate-sessions --all \
 ## Acknowledgements & License
 
 MIT License. Clean-room Antigravity protobuf wire encoding/decoding in `src/codex2agy/agy_sessions.py` is adapted from [`xhluca/session-migrate`](https://github.com/xhluca/session-migrate) (MIT License) and extended for Antigravity Desktop on macOS and Windows.
+
+Community & Discussion: [LINUX DO](https://linux.do/) — 真诚、友善、团结、专业，共建你我引以为荣之社区。
